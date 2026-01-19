@@ -1,0 +1,21 @@
+Programming:
+Programming is a process in which we write algorithms in code.
+
+Python:
+Python is a popular language that is simple and powerful.
+
+Flutter:
+Flutter is a framework that is used to build mobile applications.
+
+Personal Information:
+My name is Nashra. I am a Data Scientist.
+My best friend’s name is Malaika.
+
+Final Year Project Team:
+There are four members in the final year project team.
+The team members are: 
+1. Nashra
+2. Asfiya
+3. Azaad
+4. Muzammil
+Only these four members are working together on the final year project.
